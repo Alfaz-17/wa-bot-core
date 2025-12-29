@@ -1,0 +1,38 @@
+{
+  "name": "wa-bot-core",
+  "version": "1.0.0",
+  "description": "Core WhatsApp Web connection helper using Baileys and MongoDB",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+"keywords": [
+    "baileys",
+    "whatsapp-web",
+    "wa-bot",
+    "mongodb"
+  ],
+    "author": "Alfaz",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Alfaz-17/box-Cricket.git",
+    "directory": "wa-bot-core"
+  },
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "src"
+  ],
+  "dependencies": {
+    "@hapi/boom": "^10.0.1",
+    "@whiskeysockets/baileys": "^7.0.0-rc.9",
+    "dotenv": "^17.2.3",
+    "mongo-baileys": "^1.0.1",
+    "mongodb": "^7.0.0",
+    "pino": "^10.1.0",
+    "qrcode-terminal": "^0.12.0"
+  }
+}
