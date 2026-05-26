@@ -1,1 +1,5 @@
-export { startBot, sendMessage, isBotConnected } from './bot.js'
+export { startBot, sendMessage, isBotConnected, onMessage } from './bot.js';
+
+
+
+

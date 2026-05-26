@@ -7,13 +7,13 @@
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
-"keywords": [
+  "keywords": [
     "baileys",
     "whatsapp-web",
     "wa-bot",
     "mongodb"
   ],
-    "author": "Alfaz",
+  "author": "Alfaz",
   "license": "MIT",
   "repository": {
     "type": "git",
@@ -32,7 +32,9 @@
     "dotenv": "^17.2.3",
     "mongo-baileys": "^1.0.1",
     "mongodb": "^7.0.0",
+    "pg": "^8.21.0",
     "pino": "^10.1.0",
-    "qrcode-terminal": "^0.12.0"
+    "qrcode-terminal": "^0.12.0",
+    "uuid": "^13.0.0"
   }
 }
